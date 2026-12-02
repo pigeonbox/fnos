@@ -10,7 +10,7 @@ require (
 	github.com/oekit/concurrency v0.41.0
 	github.com/oekit/core v0.19.0
 	github.com/pigeonbox/contracts v0.26.0
-	github.com/pigeonbox/core v0.50.0
+	github.com/pigeonbox/core v0.51.0
 	github.com/stretchr/testify v1.12.1
 	go.uber.org/zap v1.28.0
 	gorm.io/gorm v1.31.2
