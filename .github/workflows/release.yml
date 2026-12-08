@@ -43,8 +43,10 @@ jobs:
           # 手动 dispatch 时按输入版本检出对应 tag,fpk 与 tag 构建严格一致
           ref: ${{ inputs.version || github.ref_name }}
       - name: 版本一致性断言(manifest 与 tag 对齐;VERSION 为列车真相源)
+        env:
+          REL_TAG: ${{ inputs.version || github.ref_name }}
         run: |
-          VER=${{ inputs.version || github.ref_name }}
+          VER="$REL_TAG"
           if [ -f VERSION ]; then
             [ "$(cat VERSION)" = "${VER#v}" ] || { echo "::error::VERSION=$(cat VERSION) ≠ tag $VER——发版走 hub 列车 bump,勿手改 VERSION"; exit 1; }
           fi
@@ -140,7 +142,7 @@ jobs:
           gh release edit "${TAG}" --repo pigeonbox/pigeonbox --latest=false || true
           echo "已回挂到 pigeonbox/pigeonbox Releases"
 
-      - name: 回调 hub 列车编排器(唤醒 advance 核对完成度;回调丢失由 hub 15 分钟 sweep 兜底,不阻断发布)
+      - name: 回调 hub 列车编排器(唤醒 advance 核对完成度;回调丢失由 hub 定时 sweep 兜底[约每 2~4 小时],不阻断发布)
         env:
           CB_TOKEN: ${{ secrets.PB_BOT_TOKEN }}
           TAG: fnos-${{ inputs.version || github.ref_name }}

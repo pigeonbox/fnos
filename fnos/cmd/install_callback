@@ -17,7 +17,8 @@
 # ${TRIM_APPDEST}/.env(cmd/main 两处都找)。写失败不阻断。
 
 quote() {
-  printf '"%s"' "$(printf '%s' "$1" | sed -e 's/\\/\\\\/g' -e 's/"/\\"/g' -e 's/\$/\\$/g')"
+  # fnos#255：补齐反引号转义，防双引号内命令替换改变口令并在 source .env 时执行命令。
+  printf '"%s"' "$(printf '%s' "$1" | sed -e 's/\\/\\\\/g' -e 's/"/\\"/g' -e 's/\$/\\$/g' -e 's/`/\\`/g')"
 }
 
 # 读 .env 里已有的某一行(逐字返回)。用于「留空=不改动」。
