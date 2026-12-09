@@ -64,7 +64,7 @@ require (
 	github.com/oekit/authx v0.17.1 // indirect
 	github.com/oekit/gormx v0.17.0 // indirect
 	github.com/oekit/logx v0.15.0 // indirect
-	github.com/oekit/pkg v0.74.1 // indirect
+	github.com/oekit/pkg v0.75.0 // indirect
 	github.com/oekit/redisx v0.20.0 // indirect
 	github.com/pandatix/go-abnf v0.5.5 // indirect
 	github.com/pelletier/go-toml/v2 v2.4.3 // indirect
