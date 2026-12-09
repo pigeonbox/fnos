@@ -7,7 +7,7 @@ toolchain go1.27.4
 require (
 	github.com/cloudwego/hertz v0.10.6
 	github.com/glebarez/sqlite v1.11.0
-	github.com/oekit/concurrency v0.44.1
+	github.com/oekit/concurrency v0.45.0
 	github.com/oekit/core v0.23.0
 	github.com/pigeonbox/contracts v0.27.0
 	github.com/pigeonbox/core v0.58.0
@@ -64,7 +64,7 @@ require (
 	github.com/oekit/authx v0.17.1 // indirect
 	github.com/oekit/gormx v0.17.0 // indirect
 	github.com/oekit/logx v0.15.0 // indirect
-	github.com/oekit/pkg v0.75.0 // indirect
+	github.com/oekit/pkg v0.76.0 // indirect
 	github.com/oekit/redisx v0.20.0 // indirect
 	github.com/pandatix/go-abnf v0.5.5 // indirect
 	github.com/pelletier/go-toml/v2 v2.4.3 // indirect
