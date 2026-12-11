@@ -10,7 +10,7 @@ require (
 	github.com/oekit/concurrency v0.45.0
 	github.com/oekit/core v0.23.1
 	github.com/pigeonbox/contracts v0.27.0
-	github.com/pigeonbox/core v0.58.0
+	github.com/pigeonbox/core v0.59.0
 	github.com/stretchr/testify v1.12.1
 	go.uber.org/zap v1.28.0
 	gorm.io/gorm v1.31.2
@@ -59,7 +59,7 @@ require (
 	github.com/modelcontextprotocol/go-sdk v1.8.0 // indirect
 	github.com/munnerz/goautoneg v0.0.0-20191010083416-a7dc8b61c822 // indirect
 	github.com/ncruces/go-strftime v1.1.0 // indirect
-	github.com/oagentkit/guardx v0.30.1 // indirect
+	github.com/oagentkit/guardx v0.31.0 // indirect
 	github.com/oagentkit/runtime v0.14.1 // indirect
 	github.com/oekit/authx v0.17.2 // indirect
 	github.com/oekit/gormx v0.17.1 // indirect
