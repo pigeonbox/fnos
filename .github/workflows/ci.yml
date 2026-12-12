@@ -73,7 +73,7 @@ jobs:
         with:
           go-version: "1.27.4"
           cache-dependency-path: go.sum
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 22
       # npm ci 走网络（拉 frontend-core tgz）⇒ 偶发失败 ⇒ 此前会**连带挡掉**后面的
